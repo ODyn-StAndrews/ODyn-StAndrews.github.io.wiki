@@ -1,4 +1,3 @@
-### GLODAP
 [Homepage](glodap.info)  
 Download location: [v2.2022](https://www.glodap.info/index.php/merged-and-adjusted-data-product-v2-2022/)
 
