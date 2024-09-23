@@ -6,7 +6,7 @@ ARCHER2 is the UK research community supercomputing facility. The purpose of thi
 
 ** If just getting started, follow the Quickstart for Users documentation (see below) **
 
-### Useful links
+## Useful links
 Archer homepage : [https://www.archer2.ac.uk/](https://www.archer2.ac.uk/)
 Documentation homepage : [https://docs.archer2.ac.uk/](https://docs.archer2.ac.uk/)
 Quickstart guides : 
@@ -15,7 +15,7 @@ Quickstart guides :
 
 User and Best Practice guide : [https://docs.archer2.ac.uk/user-guide/](https://docs.archer2.ac.uk/user-guide/)
 
-### Organization
+## Organization
 Adminisitrative details (e.g. accounts, projects, allocations) are handled via SAFE ([safe.epcc.ed.ac.uk](safe.epcc.ed.ac.uk)). Users need to sign up for an account on there, and through there, request access to a specific project (see project details below).
 
 SAFE is also the place in which a project PI can approve users, check usage, and observe allocation.
