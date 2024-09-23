@@ -1,6 +1,6 @@
 This documentation provides useful points of reference for working on JASMIN. It *should not* be used as a step-by-step guide for working on that service. For that, there is extensive documentation on the JASMIN website.
 
-[JASMIN help documents](https://help.jasmin.ac.uk/)
+[JASMIN help documents](https://help.jasmin.ac.uk/)  
 [JASMIN Accounts Portal](https://accounts.jasmin.ac.uk/)
 
 ## Getting started
@@ -74,9 +74,9 @@ Available datasets can be searched for in the [catalogue](https://help.ceda.ac.u
 
 ## Transferring data
 ### Globus
-[Command Line Interface](https://help.jasmin.ac.uk/article/4480-data-transfer-tools-globus-command-line-interface)
-[Web Interface](https://help.jasmin.ac.uk/article/5008-data-transfer-tools-using-the-globus-web-interface)
-Relevant collection is `Jasmin default collection`, and you verify permissions when attempting to access on Globus. Very easy.
+Instructions for [Command Line Interface](https://help.jasmin.ac.uk/article/4480-data-transfer-tools-globus-command-line-interface)  
+Instructions for [Web Interface](https://help.jasmin.ac.uk/article/5008-data-transfer-tools-using-the-globus-web-interface)  
+The relevant Globus collection is `Jasmin default collection`, and you verify permissions when attempting to access on Globus.
 
 ## Software
 Many software packages are maintained in the [Jaspy Software Environment](https://help.jasmin.ac.uk/docs/software-on-jasmin/jaspy-envs). This is a (set of) master conda environments that contain many of the packages you may use on a daily basis (xarray, xhistogram, mayplotlib, cartopy, etc.).
