@@ -7,3 +7,6 @@ There are a number of machines available for use.
 ### NERC facilities
 - [[ARCHER2]]
 - [[JASMIN]]
+
+## Reference and bibliography management
+The preferred reference manager is [[Zotero]], primarily for its widespread use, ease of integration into various text editing software, and ease of sharing folders and references across users.
