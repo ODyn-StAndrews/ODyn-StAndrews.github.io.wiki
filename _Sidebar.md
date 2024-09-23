@@ -1,1 +1,3 @@
-[[ARCHER2]]
+workflow
+- [[ARCHER2]]
+- [[JASMIN]]
