@@ -5,4 +5,4 @@
 > [[JASMIN]]
 
 [[Datasets]]
-> [[B-SOSE]]
+> [[BSOSE]]
