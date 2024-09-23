@@ -1,5 +1,5 @@
 [[Home]]
 
-[[workflow]]
+[[Workflow]]
 - [[ARCHER2]]
 - [[JASMIN]]
