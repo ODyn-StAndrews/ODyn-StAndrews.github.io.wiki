@@ -7,8 +7,10 @@ ARCHER2 is the UK research community supercomputing facility. The purpose of thi
 ** If just getting started, follow the Quickstart for Users documentation (see below) **
 
 ## Useful links
-Archer homepage : [https://www.archer2.ac.uk/](https://www.archer2.ac.uk/)
-Documentation homepage : [https://docs.archer2.ac.uk/](https://docs.archer2.ac.uk/)
+Archer homepage : [https://www.archer2.ac.uk/](https://www.archer2.ac.uk/)  
+
+Documentation homepage : [https://docs.archer2.ac.uk/](https://docs.archer2.ac.uk/)  
+
 Quickstart guides : 
 - Getting an account, requesting access to projects, logging on, basic filesystem details: [https://docs.archer2.ac.uk/quick-start/quickstart-users/](https://docs.archer2.ac.uk/quick-start/quickstart-users/)
 - Compiling and running software : [https://docs.archer2.ac.uk/quick-start/quickstart-developers/](https://docs.archer2.ac.uk/quick-start/quickstart-users/)
