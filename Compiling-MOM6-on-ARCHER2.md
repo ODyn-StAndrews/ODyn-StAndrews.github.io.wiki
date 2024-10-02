@@ -1,5 +1,8 @@
 Following the general instructions on the [MOM6 wiki](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started).
 
+- Info on [[ARCHER2]]
+- Info on [[MOM6]]
+
 # Dataset downloads
 
 Download datasets to ARCHER2 with 
