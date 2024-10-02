@@ -2,7 +2,7 @@
 
 ## [[Workflow]]
 > [[ARCHER2]]  
-> [[JASMIN]]
+> [[JASMIN]]  
 > [[Globus]]
 
 ## [[Datasets]]  
