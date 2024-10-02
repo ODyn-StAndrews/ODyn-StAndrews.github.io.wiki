@@ -1,5 +1,7 @@
 Following the general instructions on the [MOM6 wiki](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started).
 
+# Dataset downloads
+
 Download datasets to ARCHER2 with 
 ```
 wget -r ftp://ftp.gfdl.noaa.gov/perm/Alistair.Adcroft/MOM6-testing/
