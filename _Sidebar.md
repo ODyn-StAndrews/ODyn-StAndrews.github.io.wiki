@@ -15,5 +15,5 @@
 > [[GLODAP]]  
 > [[BSOSE]]
 
-## Numerical models
+## [[Numerical models]]
 > [[MOM6]]
