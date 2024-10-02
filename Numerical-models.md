@@ -1,4 +1,4 @@
-A common tool within the research group is numerical models of the ocean, climate, or earth system. Linked here are a collection of pages that highlight resources for different models, as well as tips and advice for compiling them on different computers.
+A common tool used in the research group is numerical models of the ocean circulation, climate, or earth system. Linked here are pages that outline resources available for different models, as well as tips and advice for compiling them on different computers.
 
 # Ocean models
 > [[MOM6]]  
