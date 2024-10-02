@@ -81,7 +81,7 @@ Instructions for [Web Interface](https://help.jasmin.ac.uk/article/5008-data-tra
 The relevant Globus collection is `Jasmin default collection`, and you verify permissions when attempting to access on Globus.
 
 ### Transfers to/from ARCHER2
-A page dedicated to this topic is here: [[Transferring data between ARCHER2 and JASMIN]] .
+The procedure for transferring from ARCHER2 to JASMIN is outlined comprehensively [here](https://help.jasmin.ac.uk/docs/data-transfer/transfers-from-archer2/). The recommended approach (GridFTP) may be overkill for some purposes (e.g. transferring a couple of small files, in which case a straightforward [SSH approach](https://help.jasmin.ac.uk/docs/data-transfer/rsync-scp-sftp/) would be fine) but is worth establishing as part of the main workflow anyway, since it can be generally useful.
 
 ## Software
 Many software packages are maintained in the [Jaspy Software Environment](https://help.jasmin.ac.uk/docs/software-on-jasmin/jaspy-envs). This is a (set of) master conda environments that contain many of the packages you may use on a daily basis (xarray, xhistogram, mayplotlib, cartopy, etc.).
