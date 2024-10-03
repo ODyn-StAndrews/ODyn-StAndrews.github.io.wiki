@@ -1,7 +1,7 @@
 Transferring data between remote machines, such as from `PP/AN` to `della` (GFDL/Princeton machines) or from `ARCHER2` to `JASMIN` (NERC machines), or indeed any combination of these machines, is straightforward with Globus.
 
 # Accessing Globus and adding identities
-- Navigate to [globus.org](globus.org).
+- Navigate to [globus.org](https://www.globus.org).
 - Log-in with your chosen credentials; these could be  NOAA credentials, the credentials for another listed institution (e.g. Princeton University), or gmail or OrcID.
 - Whatever credentials you use will become your *primary identity*.
 	- Note that I log-in with my OrcID account because it is agnostic to institution (so I won't run into trouble if I lose access to my accounts for that institution). Your primary institution does not impact where and how you are allowed to transfer data, since all of your institutions are ultimately added as "identities".
