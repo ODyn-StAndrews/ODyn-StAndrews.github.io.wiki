@@ -39,7 +39,7 @@ Host sci1
 Similar lines could be added for `sci2`, `sci3`, etc. Note that logging onto the science nodes with agent forwarding on is essential for interacting with GitHub.
 
 ## Jupyter notebooks
-JASMIN has a JupyterHub, making access to Jupyter Lab exceptionally straightforward. Simply navigate to [notebooks.jasmin.ac.uk](notebooks.jasmin.ac.uk), login, complete 2-factor authentication, and you're in. Notebooks are initiated with 4 CPUs and 16GB of RAM. This cannot be changed.
+JASMIN has a JupyterHub, making access to Jupyter Lab exceptionally straightforward. Simply navigate to [notebooks.jasmin.ac.uk](https://www.notebooks.jasmin.ac.uk), login, complete 2-factor authentication, and you're in. Notebooks are initiated with 4 CPUs and 16GB of RAM. This cannot be changed.
 
 JASMIN notebooks service [documentation](https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service).
 
