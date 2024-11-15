@@ -1,7 +1,7 @@
 ## [[Home]]
 
 ## [[Resources]]
-> [[Seminar series]]
+> [[Seminar series]]  
 > [[Mailing lists]]
 
 ## [[Workflow]]
