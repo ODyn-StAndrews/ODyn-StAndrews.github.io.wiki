@@ -4,4 +4,4 @@ The [Centre for Ethics, Philosophy, and Public Affairs](https://ceppa.wp.st-andr
 
 # Virtual
 
-The US Climate Variability (CLIVAR) program hosts webinars on a wide range of climate-relevant topics. See further details [here](https://usclivar.org/webinars).
+The [US Climate Variability](https://usclivar.org/) (CLIVAR) program hosts webinars on a wide range of climate-relevant topics. See further details [here](https://usclivar.org/webinars).
