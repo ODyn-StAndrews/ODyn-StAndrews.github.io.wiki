@@ -1,7 +1,7 @@
 ## [[Home]]
 
 ## [[Resources]]
-> [[Mailing lists]]
+> [[Seminar series]]
 
 ## [[Workflow]]
 > [[ARCHER2]]  
