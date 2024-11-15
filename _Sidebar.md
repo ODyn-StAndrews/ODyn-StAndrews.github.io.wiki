@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## [[University of St Andrews : Resources]]
+## [[Resources]]
 > [[Mailing lists]]
 
 ## [[Workflow]]
