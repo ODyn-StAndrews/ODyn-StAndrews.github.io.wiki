@@ -18,3 +18,7 @@ A collection of mailing lists relevant to ocean and climate dynamics.
 - Posts about jobs, seminars, workshops
 - [Subscribe](https://lists.cryolist.org/mailman/listinfo/cryolist)
 
+**US Climate Variability (CLIVAR) newsletter**
+- All things climate and climate variability, centered on US activities.
+- Monthly postings highlighting special reports, upcoming events, conferences, jobs, webinars.
+- [Subscribe](https://usclivar.org/get-involved)
