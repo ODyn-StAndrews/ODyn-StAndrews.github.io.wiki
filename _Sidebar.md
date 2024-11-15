@@ -1,7 +1,7 @@
 ## [[Home]]
 
 ## [[Resources]]
-> [[Centres and networks]]
+> [[Centres and networks]]  
 > [[Seminar series]]  
 > [[Mailing lists and newsletters]]
 
