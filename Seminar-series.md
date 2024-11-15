@@ -6,4 +6,4 @@ The [Centre for Ethics, Philosophy, and Public Affairs](https://ceppa.wp.st-andr
 
 The [US Climate Variability (CLIVAR)](https://usclivar.org/) program hosts webinars on a wide range of climate-relevant topics. See further details [here](https://usclivar.org/webinars).
 
-The [Paleoclimate Model Intercomparison Project (PMIP)](https://pmip.lsce.ipsl.fr/) hosts a regular webinar, titled PMIP-WINGS (Web-based INteractive Global Seminars). See past talks and sign up for alerts [here](https://pmip4.lsce.ipsl.fr/doku.php/wings:index).
+The [Paleoclimate Model Intercomparison Project (PMIP)](https://pmip.lsce.ipsl.fr/) hosts a monthly webinar, titled PMIP-WINGS (Web-based INteractive Global Seminars). See past talks and sign up for alerts [here](https://pmip4.lsce.ipsl.fr/doku.php/wings:index).
