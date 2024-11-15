@@ -7,6 +7,11 @@ A collection of mailing lists relevant to ocean and climate dynamics.
 - Approximately weekly
 - [Subscribe](https://public.govdelivery.com/accounts/UKNERC/subscriber/new?preferences=true#tab1)
 
+**UK Met Office**
+- A number of different newsletters on different topics of interest, e.g. wearther, climate, etc.
+- Approximately weekly.
+- [Subscribe](https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/subscribe-to-email-alerts)
+
 **US Climate Variability (CLIVAR) newsgram**
 - All things climate and climate variability, centered on US activities.
 - Monthly postings highlighting special reports, upcoming events, conferences, jobs, webinars.
