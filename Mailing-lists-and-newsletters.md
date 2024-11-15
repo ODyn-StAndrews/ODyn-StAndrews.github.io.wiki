@@ -13,10 +13,6 @@ A collection of mailing lists relevant to ocean and climate dynamics.
 - [Subscribe](https://usclivar.org/get-involved)
 
 # Mailing lists
-
-**
-https://forms.office.com/pages/responsepage.aspx?id=1LH6uCPtgEGZAC0qeIDpugFrk6z9Z8hOt45XlM-vrpVUMVA2SEpPWUlFREtMUkpQNkJPNjRRWDJHRi4u&route=shorturl
-
 These mailing lists generally include postings on jobs and PhD opportunities, as well as some specialised upcoming workshops and seminars. They are not curated (though they are moderated), meaning that users post to the list directly. It is recommend selecting to get posts as a "daily digest" if possible.
 
 **Geophysical Fluid Dynamics (GFD) list**
