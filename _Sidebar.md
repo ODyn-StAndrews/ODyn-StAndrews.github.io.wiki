@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## [[General Resources]]
+## [[General resources]]
 > [[Centres and networks]]  
 > [[Seminar series]]  
 > [[Mailing lists and newsletters]]
