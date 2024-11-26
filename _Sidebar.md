@@ -1,9 +1,11 @@
 ## [[Home]]
 
-## [[General resources]]
+## [[General information]]
+> [[Conferences]]  
 > [[Centres and networks]]  
 > [[Seminar series]]  
-> [[Mailing lists and newsletters]]
+> [[Mailing lists and newsletters]]  
+> [[Summer schools]]
 
 ## [[Workflow]]
 > [[ARCHER2]]  
