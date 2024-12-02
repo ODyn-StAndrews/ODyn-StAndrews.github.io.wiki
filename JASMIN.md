@@ -38,6 +38,18 @@ Host sci1
 ```
 Similar lines could be added for `sci2`, `sci3`, etc. Note that logging onto the science nodes with agent forwarding on is essential for interacting with GitHub.
 
+Or you can use a proxyjump to login to the science nodes directly: 
+```
+Host sci1.jasmin
+  Hostname sci1.jasmin.ac.uk
+  User xtiliang
+  IdentityFile ~/.ssh/id_rsa_jasmin
+  ProxyJump jasmin
+  ForwardAgent yes
+  ForwardX11 yes
+```
+Notice you also need to add `ForwardX11 yes` to the end of jasmin config paragraph to enable the jump. Now `ssh sci1.jasmin` will login to the science mode in one step.
+
 ## Jupyter notebooks
 JASMIN has a JupyterHub, making access to Jupyter Lab exceptionally straightforward. Simply navigate to [notebooks.jasmin.ac.uk](https://notebooks.jasmin.ac.uk), login, complete 2-factor authentication, and you're in. Notebooks are initiated with 4 CPUs and 16GB of RAM. This cannot be changed.
 
