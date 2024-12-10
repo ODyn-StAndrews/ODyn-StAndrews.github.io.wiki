@@ -50,7 +50,7 @@ heat_flux = xr.Dataset()
 wind_stress.to_netcdf('wind_stress.nc')
 heat_flux.to_netcdf('heat_flux.nc')
 ```
-This Python scripts generates 3 NetCDF files, one containing the full grid data, and the other two containing the surface forcing data.
+This Python script generates 3 NetCDF files, one containing the full grid data, and the other two containing the surface forcing data.
 While the grid specification might not change much from one computation to another, forcing parameters are something that we want to be able to change easily in order to study the response of the model to these changing parameters, and this is where Bash scripts come into play.
 
 The first step is to create a template Python file, say `generate_input_for_MOM6.py.temp` that is exactly the same as the one above, but where numerical values of parameters are replaced by keywords, and which would look like this:
