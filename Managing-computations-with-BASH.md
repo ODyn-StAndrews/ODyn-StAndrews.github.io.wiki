@@ -174,7 +174,7 @@ LON_EAST=80.0
 MAX_DEPTH=4000.0
 ```
 
-Then we want to change the maximum wind stress through 3 values, and the maximum heat flux value through 2 values. This is done through a for loop, which syntax is:
+Then we want to change the maximum wind stress through three values, and the maximum heat flux through two values. This is done through a "for" loop, which syntax is:
 ```bash
 for parameters in value1 value2 value3
 do 
