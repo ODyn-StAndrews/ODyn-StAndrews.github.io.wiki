@@ -8,11 +8,17 @@
 > [[Summer schools]]
 
 ## [[Workflow]]
-> [[Bash shell scripts]]
+
+*General*
+> [[Bash shell scripts]]  
+
+*Remote machines*  
+> [[Accessing remote machines]]  
 > [[ARCHER2]]  
 > [[JASMIN]]  
+
+*Data management and transfers*  
 > [[Globus]]  
-> [[Remote machine access]]
 
 ## [[Datasets]]  
 *Ocean hydrography and reanalysis*
