@@ -26,7 +26,7 @@ Maddie Shankle
 
 # ARCHER2
 
-## Logging on to ARCHER2 from a Windows machine using PuTTY
+## Logging on using PuTTY
 
 1. Download [PuTTY](https://www.putty.org/), a free SSH client for Windows.
 
@@ -42,7 +42,7 @@ Maddie Shankle
 4. Double-click or select and click “Open” on your saved ARCHER2 session to launch the log in page to archer. Enter your ARCHER2 username, your passphrase for your private key if you made one, and the TOTP code from your MFA app.
 
 
-## Browsing/Transferring files to/from ARCHER2 from a Windows machine using WinSCP
+## Browsing/Transferring files using WinSCP
 
 1. Download [WinSCP](https://winscp.net/eng/download.php), a free SHTP client for Windows
 2. Launch WinSCP and at the top left click “New Tab”
