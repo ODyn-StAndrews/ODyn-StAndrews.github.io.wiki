@@ -17,4 +17,4 @@ Plenty of things, among which file automatic filling, complex pre-calculations, 
 
 Basically, Bash scripts can be used to automatically generate running directories, put in there all the required input files, and submit the job to e.g. SLURM.
 
-Here is an example using a bash shell script to [[Managing computations with BASH]]
+Here is an example using a bash shell script to write and change a python file before runnning it: [[Managing computations with BASH]]
