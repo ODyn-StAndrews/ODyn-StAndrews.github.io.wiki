@@ -1,5 +1,3 @@
-## Example
-
 We'll go through a working example, and detail the meaning of every relevant subpart of the code.
 
 For this example, we consider that we have a Python script, called `generate_input_for_MOM6.py`, that generates a bunch of [NetCDF](https://www.unidata.ucar.edu/software/netcdf/) files to be given as input to (e.g.) MOM6.
