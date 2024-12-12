@@ -56,11 +56,11 @@ Maddie Shankle
 6. Now, you can double-click the “site” you’ve saved to launch into ARCHER. You may need to enter the passphrase for your private key if you made one, and you may need to enter a TOTP code from your MFA app if you haven’t logged on to ARCHER in the last few hours (see Step 2 of “Logging on to ARCHER2 from a Windows machine using PuTTY” for a link on how to set up MFA).
 
 
-## Transferring files from ARCHER2 to JASMIN <-- work in progress
+## Transferring files from ARCHER2 to JASMIN  
 
-Instructions on how Maddie has historically done this can be found [here](https://hackmd.io/6PyfCkd1QKqmPTTDhsQ__Q#Transferring-data-from-ARCHER2-gt-JASMIN), but with JASMIN’s operating system update (to [Rocky Linux 9](https://help.jasmin.ac.uk/docs/software-on-jasmin/rocky9-migration-2024/), Dec 2024) this may no longer be supported! (Maddie hasn’t tested, 2024-12-10)  
+Transferring data to JASMIN can be done via the online [Globus Connect Server](https://www.globus.org/globus-connect-server). More information on Globus can be found on the [Globus](https://github.com/ODyn-StAndrews/ODyn-StAndrews.github.io/wiki/Globus) page on this Wiki. See documentation from [JASMIN](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/) and [ARCHER](https://docs.archer2.ac.uk/data-tools/globus/) on how to access their respective collections and initiate a data transfer (the same instructions are detailed on both pages).  
 
-Regardless, the official recommended file transfer procedure to/from JASMIN is now via the [Globus Connect Server](https://www.globus.org/globus-connect-server). Maddie has never done this, more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/).
+Note you can also transfer data between ARCHER/JASMIN and your local machine using the Globus Connect Personal app (more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-connect-personal/)).
 
 # JASMIN
 
@@ -79,7 +79,8 @@ Regardless, the official recommended file transfer procedure to/from JASMIN is n
    1. There are six virtual machines (numbered 01-06) and two physical machines (sci-ph-01 and sci-ph-02).
    2. You can then access the group workspace with: `cd /gws/nopw/j04/co2clim/`
 
-## SFTP file transfer to/from JASMIN <-- work in progress
-With JASMIN’s operating system update (to [Rocky Linux 9](https://help.jasmin.ac.uk/docs/software-on-jasmin/rocky9-migration-2024/), Dec 2024), the official recommendation is now to transfer files to/from JASMIN via the [Globus Connect Server](https://www.globus.org/globus-connect-server). Maddie has never done this, more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/).
+## Transferring files to/from JASMIN
+Transferring data to JASMIN can be done via the online [Globus Connect Server](https://www.globus.org/globus-connect-server). More information on Globus can be found on the [Globus](https://github.com/ODyn-StAndrews/ODyn-StAndrews.github.io/wiki/Globus) page on this Wiki. See documentation from [JASMIN](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/) and [ARCHER](https://docs.archer2.ac.uk/data-tools/globus/) on how to access their respective collections and initiate a data transfer (the same instructions are detailed on both pages).  
 
+Note you can also transfer data between ARCHER/JASMIN and your local machine using the Globus Connect Personal app (more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-connect-personal/)).
 
