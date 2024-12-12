@@ -9,9 +9,9 @@ Maddie Shankle
 
 # Hypatia
 
-## Logging on to hypatia HPC from a Windows machine using PuTTY
+## Logging on using PuTTY
 
-1. Email Herbert Fruchtl and ask him to make an account for you on hypatia. Your St Andrews username will be your hypatia username. 
+1. Email Hypatia admin and ask them to make an account for you (see the [St Andrews HPC page](https://www.st-andrews.ac.uk/high-performance-computing/getting-started/) for details). Your St Andrews username will be your hypatia username. 
 
 2. Download [PuTTY](https://www.putty.org/), a free SSH client for Windows.
 
