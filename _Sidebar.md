@@ -10,7 +10,7 @@
 ## [[Workflow]]
 
 *General*
-> [[Bash shell scripts]]  
+> [[Bash]]  
 
 *Remote machines*  
 > [[Accessing remote machines]]  
