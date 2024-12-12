@@ -7,13 +7,11 @@ Maddie Shankle
 * **_SSH keys:_** Two files (one public key file and one private key file) used for security purposes when logging into some HPCs. Both are kept on your computer. The public key file you will send to the HPC administrator (e.g. Herbert Fruchtl for hypatia). The private key is used by your computer to identify itself when logging into the remote HPC.
 * **_SFTP:_** Secure file transfer protocol. A protocol that allows users to transfer files between their local computer and a remote server.
 
-
-
-# hypatia
+# Hypatia
 
 ## Logging on to hypatia HPC from a Windows machine using PuTTY
 
-1. Email Herbert Fruchtl and ask him to make an account for you on hypatia. Your St Andrews username will likely be your hypatia username. 
+1. Email Herbert Fruchtl and ask him to make an account for you on hypatia. Your St Andrews username will be your hypatia username. 
 
 2. Download [PuTTY](https://www.putty.org/), a free SSH client for Windows.
 
@@ -24,9 +22,7 @@ Maddie Shankle
    2. Note, if ssh keys are implemented later (currently not required for logging on to hypatia), your private key file should be added under “Connection > SSH > Auth > Credentials”.  
    3. In “Session”, name your session under “Saved Sessions” and click “Save”. From now on, you can select this session and click “Open” to launch it (or click “Load” to load its settings should you wish to make any changes. Don’t forget to click “Save” after making edits!)  
 
-4. As of Dec 2024, upon your first login, you should use a given password specified by Herbert (ask Herbert, Maddie, or another ODYn  member for this password), but hypatia will then prompt you to change it to whatever you like (10 character minimum).
-
-
+4. Upon your first login, you will use a password given to you by the Hypatia admin. You will be prompted to change it to whatever you like (10 character minimum).
 
 # ARCHER2
 
@@ -66,8 +62,6 @@ Instructions on how Maddie has historically done this can be found [here](https:
 
 Regardless, the official recommended file transfer procedure to/from JASMIN is now via the [Globus Connect Server](https://www.globus.org/globus-connect-server). Maddie has never done this, more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/).
 
-
-
 # JASMIN
 
 ## Logging on to JASMIN from a Windows machine using MobaXterm
@@ -84,9 +78,6 @@ Regardless, the official recommended file transfer procedure to/from JASMIN is n
 6. If you have been granted access to the [scientific analysis servers](https://help.jasmin.ac.uk/docs/interactive-computing/sci-servers/) (needed to access the group workspace), you can log on to any of those with: `ssh sci-vm-01@jasmin.ac.uk`  
    1. There are six virtual machines (numbered 01-06) and two physical machines (sci-ph-01 and sci-ph-02).
    2. You can then access the group workspace with: `cd /gws/nopw/j04/co2clim/`
-
-
-
 
 ## SFTP file transfer to/from JASMIN <-- work in progress
 With JASMIN’s operating system update (to [Rocky Linux 9](https://help.jasmin.ac.uk/docs/software-on-jasmin/rocky9-migration-2024/), Dec 2024), the official recommendation is now to transfer files to/from JASMIN via the [Globus Connect Server](https://www.globus.org/globus-connect-server). Maddie has never done this, more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/).
