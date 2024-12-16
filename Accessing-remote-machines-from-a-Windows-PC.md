@@ -62,6 +62,7 @@ Transferring data to JASMIN can be done via the online [Globus Connect Server](h
 
 Note you can also transfer data between ARCHER/JASMIN and your local machine using the Globus Connect Personal app (more info [here](https://help.jasmin.ac.uk/docs/data-transfer/globus-connect-personal/)).
 
+
 # JASMIN
 
 ## Logging on to JASMIN from a Windows machine using MobaXterm
@@ -78,6 +79,21 @@ Note you can also transfer data between ARCHER/JASMIN and your local machine usi
 6. If you have been granted access to the [scientific analysis servers](https://help.jasmin.ac.uk/docs/interactive-computing/sci-servers/) (needed to access the group workspace), you can log on to any of those with: `ssh sci-vm-01@jasmin.ac.uk`  
    1. There are six virtual machines (numbered 01-06) and two physical machines (sci-ph-01 and sci-ph-02).
    2. You can then access the group workspace with: `cd /gws/nopw/j04/co2clim/`
+
+
+## Browsing files using WinSCP
+
+1. Download [WinSCP](https://winscp.net/eng/download.php), a free SHTP client for Windows
+2. Launch WinSCP and at the top left click “New Tab”
+3. On the “Login” window that opens, click “New Site” and set the following settings:
+   1. File protocol: SFTP
+   2. Host name: xfer-vm-01.jasmin.ac.uk (or -02 or -03)
+   3. Port number: 22
+   4. User name: your JASMIN username 
+4. Now click “Advanced…”, and under “SSH > Authentication”, click the “…” under “Private key file” to browse to the path on your local computer to your JASMIN private key file.
+5. Click “Ok” to close the advanced settings and click “Save” back on the main “Login” window to save your settings. 
+6. Now, you can double-click the “site” you’ve saved to launch into JASMIN. You may need to enter the passphrase for your private key if you made one.
+
 
 ## Transferring files to/from JASMIN
 Transferring data to JASMIN can be done via the online [Globus Connect Server](https://www.globus.org/globus-connect-server). More information on Globus can be found on the [Globus](https://github.com/ODyn-StAndrews/ODyn-StAndrews.github.io/wiki/Globus) page on this Wiki. See documentation from [JASMIN](https://help.jasmin.ac.uk/docs/data-transfer/globus-transfers-with-jasmin/) and [ARCHER](https://docs.archer2.ac.uk/data-tools/globus/) on how to access their respective collections and initiate a data transfer (the same instructions are detailed on both pages).  
