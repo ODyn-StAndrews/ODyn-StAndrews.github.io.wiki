@@ -74,7 +74,7 @@ Note you can also transfer data between ARCHER/JASMIN and your local machine usi
    2. Also click the (+) button under “Load following keys at MobAgent startup” and add the path on your local computer to the private key file you generated as part of Step 1.
    3. Click “OK” and close the “Settings” window.
 4. Click on the little tab with a “+” on it near the top (under the top bar where the “Settings” button was) to open a new terminal window within MobaXterm.
-5. SSH onto any of the JASMIN login servers (numbered 01-04) with the command: ssh -A username@login-01.jasmin.ac.uk 
+5. SSH onto any of the JASMIN login servers (numbered 01-04) with the command: `ssh -A username@login-01.jasmin.ac.uk` 
    1. There are four login servers (numbered login-01 to login-04). If you ever fail to login and get a “timed out” message, try using a different login server.
 6. If you have been granted access to the [scientific analysis servers](https://help.jasmin.ac.uk/docs/interactive-computing/sci-servers/) (needed to access the group workspace), you can log on to any of those with: `ssh sci-vm-01@jasmin.ac.uk`  
    1. There are six virtual machines (numbered 01-06) and two physical machines (sci-ph-01 and sci-ph-02).
