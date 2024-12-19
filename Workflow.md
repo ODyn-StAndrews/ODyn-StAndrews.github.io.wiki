@@ -7,7 +7,7 @@ This page contains information of the standard or default workflow of the Ocean 
 ### Personal machines
 
 ### Remote machines and HPC
-There are a number of machines available for use. See also details on [[Accessing remote machines]].
+There are a number of machines available for use. See details on [[Accessing remote machines]].
 
 #### University of St Andrews
 - [[Hypatia]]
