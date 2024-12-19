@@ -1,16 +1,28 @@
 This page contains information of the standard or default workflow of the Ocean Dynamics research group.
 
-## High Performance Computing
-There are a number of machines available for use.
-### University of St Andrews
+## General
 
-### NERC facilities
+## Hardware
+
+### Personal machines
+
+### Remote machines and HPC
+There are a number of machines available for use. See also details on [[Accessing remote machines]].
+
+#### University of St Andrews
+- [[Hypatia]]
+
+#### NERC facilities
 - [[ARCHER2]]
 - [[JASMIN]]
 
-## Analysing model output
+## Software
+- [[Bash]]
+- [[python]]
 
-- [General analysis](https://github.com/ODyn-StAndrews/ODyn-StAndrews.github.io/wiki/General-analysis)
+### Analysing model output
+
+- [[General analysis]]
 
 ## Reference and bibliography management
 The preferred reference manager is [[Zotero]], primarily for its widespread use, ease of integration into various text editing software, and ease of sharing folders and references across users.
