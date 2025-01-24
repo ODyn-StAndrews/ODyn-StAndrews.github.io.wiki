@@ -28,7 +28,7 @@
 
 *Ocean biogeochemistry*  
 > [[GLODAP]]  
-> [[BSOSE]]
+> [[BSOSE]]  
 > [[GOBAI-O2]]
 
 ## [[Numerical models]]
