@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## [[General information]]
+## General information
 > [[Conferences]]  
 > [[Centres and networks]]  
 > [[Seminar series]]  
