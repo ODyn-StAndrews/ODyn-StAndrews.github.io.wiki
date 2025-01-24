@@ -29,7 +29,7 @@
 *Ocean biogeochemistry*  
 > [[GLODAP]]  
 > [[BSOSE]]  
-> [[GOBAI-O2]]
+> [[GOBAI O2]]
 
 ## [[Numerical models]]
 > [[MOM6]]  
