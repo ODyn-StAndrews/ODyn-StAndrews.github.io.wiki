@@ -1,4 +1,3 @@
-### GOBAI-O2
 [Homepage](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.nodc:0259304)  
 Associated paper: [Sharp et al. (2022)](https://essd.copernicus.org/preprints/essd-2022-308/)  
 Download location: [NCEI](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.nodc:0259304)  
