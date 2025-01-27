@@ -6,8 +6,8 @@ This documentation provides useful points of reference for working on JASMIN. It
 ## Getting started
 Follow the step-by-step instructions on the JASMIN [Getting Started](https://help.jasmin.ac.uk/docs/getting-started/) help page. The important steps are to generate an account, generate an `ssh` key-pair, and logging in with `ssh`.
 
-## Logging in on and off campus
-Logging into JASMIN is via the `login` nodes: `login1.jasmin.ac.uk`. To log in to this node, you need to have a `.ac.uk` IP address. This causes a real headache when working off campus (even routing via the St Andrews VPN does not work, for various reasons). As a result, they have a lower security `login2.jasmin.ac.uk` server that acts as a workaround. Likewise, for data transfer, there is a `xfer3.jasmin.ac.uk` server. You need to request access to this server (as with any `xfer` node).
+## Logging in
+Logging into JASMIN is via the `login` nodes: `login-01.jasmin.ac.uk`.
 
 From either of the `login` nodes, you then log in to the science nodes (`sci1.jasmin.ac.uk`, `sci2.jasmin.ac.uk`, etc.) to do analysis.
 ### SSH config
