@@ -1,10 +1,8 @@
-Maddie Shankle, 16 January 2025.  
-
 This document is a list of funding available to PhD students only (listed first) or PhD students and early career researchers (ECRs). Funding is also organized by category (either meeting attendance, or general research activities). (Note that some of the funding listed here for PhD students is internal to the University of St Andrews and only available to matriculated students.)  
 
 If you apply to any of these, please edit this Wiki page to add helpful information (e.g., amount, due date or time-of-year for deadlines, etc.). 
 
-(*) = ask Maddie for past application materials!  
+(*) = past application materials available  
 
 
 ### Meeting Attendance – PhD Students Only
@@ -19,7 +17,7 @@ If you apply to any of these, please edit this Wiki page to add helpful informat
 ### Meeting Attendance And/Or Research/Other Activities – PhD Students Only
 -	(*) [GSIS Interdisciplinary PhD Research and Travel Fund](https://www.st-andrews.ac.uk/graduate-school/research/research-interdisciplinary-phd-fund/) (Graduate School for Interdisciplinary Studies). “To support PhD students in an interdisciplinary activity to help further their postgraduate research.” This can be research/activity or meeting attendance. Just have to convince them that your research is interdisciplinary!  
 -	(*) [St Leonard's College Postgraduate Travel Award](https://www.st-andrews.ac.uk/study/fees-and-funding/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-college-postgraduate-travel-award/). “Supports postgraduate students with any travel that would benefit their research and development. Applications for the award are open to all postgraduate students who are matriculated at the University of St Andrews for any postgraduate degree. The grant can cover travel expenses towards travel, accommodation and subsistence for any trips taken up to July 2025.”   
--	(*) [University of St Andrews Employability Bursary](https://www.st-andrews.ac.uk/careers/internships/employability-bursary/). Maddie was able to convince them that attending a meeting enhanced my career prospects and employability! 
+-	(*) [University of St Andrews Employability Bursary](https://www.st-andrews.ac.uk/careers/internships/employability-bursary/). In the past, it's been possible to convince them that attending a meeting enhances career prospects and employability! 
 
 ### Meeting Attendance – PhDs and ECR
 -	(*) [Geochemistry Group offers support](https://geochemistry.group/funding-opportunities/) to attend any meeting, but you first must have attended one of their meetings to be eligible.  
