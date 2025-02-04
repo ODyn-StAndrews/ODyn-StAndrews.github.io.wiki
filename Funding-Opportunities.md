@@ -2,7 +2,7 @@ This document is a list of funding available to PhD students only (listed first)
 
 If you apply to any of these, please edit this Wiki page to add helpful information (e.g., amount, due date or time-of-year for deadlines, etc.). 
 
-(*) = past application materials available  
+(*) = past application materials available, enquire with group.
 
 
 ### Meeting Attendance – PhD Students Only
