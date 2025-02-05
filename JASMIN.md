@@ -95,6 +95,12 @@ The relevant Globus collection is `Jasmin default collection`, and you verify pe
 ### Transfers to/from ARCHER2
 Procedures for transferring between ARCHER2 and JASMIN is outlined [here](https://help.jasmin.ac.uk/docs/data-transfer/transfers-from-archer2/). However, this has not been updated to accommodate the generally preferred approach, which is to use the [[Globus]] Web Interface. Both ARCHER2 and JASMIN have Globus collections, so transfers between them is straightforward. See [[Globus]] for details of how to use the web interface to perform these transfers.
 
+### Making data available to external collaborators
+On the Group Workspace, there is a `public` folder. Anything in this folder can be accessed via an HTTP protocol via the server [https://gws-access.jasmin.ac.uk/](https://gws-access.jasmin.ac.uk/). So, for example, an external collaborator could download files from that folder using `wget`:
+```
+wget https://gws-access.jasmin.ac.uk/public/co2clim/path/to/file .
+```
+
 ## Software
 Many software packages are maintained in the [Jaspy Software Environment](https://help.jasmin.ac.uk/docs/software-on-jasmin/jaspy-envs). This is a (set of) master conda environments that contain many of the packages you may use on a daily basis (xarray, xhistogram, mayplotlib, cartopy, etc.).
 
