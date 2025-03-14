@@ -21,6 +21,12 @@
 > [[Globus]]  
 
 ## [[Datasets]]  
+*Atmospheric reanalysis*
+> [[ERA5]]  
+> [[JRA55]]  
+> [[JRA55-DO]]  
+> [[MERRA2]]  
+
 *Ocean hydrography and reanalysis*
 > [[BSOSE]]  
 > [[EN4]]  
