@@ -22,7 +22,9 @@ TEND =ADV + DIFF + SURF + BIO
 
 ## Terms in tracer budget
 LHS $`TEND`$ is the time difference of concentration `TRAC01`, namely
-```math \frac{DIC(t_{n+1}) - DIC(t_n)}{\Delta t} ```
+```math 
+\frac{DIC(t_{n+1}) - DIC(t_n)}{\Delta t} 
+```
 
 [(?) Or with correction for nonlinear surface in BSOSE.
 ```math
